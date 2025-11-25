@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS files (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  ext VARCHAR(10) NOT NULL,
+  category VARCHAR(100),
+  description TEXT,
+  size INT,
+  path VARCHAR(500) NOT NULL,
+  uploaded_at TIMESTAMP DEFAULT NOW()
+);

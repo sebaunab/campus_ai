@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+psycopg2-binary
+python-multipart
+# se añadirán luego:
+# sentence-transformers
+# faiss-cpu
+# pypdf
+# python-docx
+python-multipart
+pyjwt
+fastapi
+uvicorn[standard]
+sqlalchemy
+pyjwt
+passlib[bcrypt]
+pydantic[email]
+python-multipart
+pydantic-settings

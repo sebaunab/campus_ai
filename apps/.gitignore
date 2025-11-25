@@ -1,0 +1,21 @@
+# Node / React
+apps/frontend/node_modules
+apps/frontend/.vite
+apps/frontend/dist
+
+# Python
+apps/backend/.venv
+apps/backend/__pycache__
+*.pyc
+
+# Entornos / secretos
+.env
+apps/backend/.env
+apps/frontend/.env*
+storage/
+indexes/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
